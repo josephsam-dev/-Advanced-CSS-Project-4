@@ -1,0 +1,300 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Source Sans Pro', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Reusable Section Styles */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ffe6e0;
+}
+
+.hero h1 {
+  font-size: 40px;
+  color: #ff6f61;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero button {
+  background-color: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background-color: #ff3b2e;
+}
+
+/* About Section */
+.about h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ff6f61;
+}
+
+/* Projects Section */
+.projects h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.project-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-item img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.project-item h3 {
+  margin-top: 15px;
+}
+
+/* Videos Section */
+.videos h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+
+.video-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.video-item {
+  width: 300px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.video-item iframe {
+  width: 100%;
+  height: 180px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.video-item h3 {
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+/* Membership Section */
+.membership h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+
+.membership-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.membership-item {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.membership-item:hover {
+  transform: translateY(-5px);
+}
+
+.membership-item h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #ff6f61;
+}
+
+.membership-item p {
+  font-size: 18px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.membership-item ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 15px;
+}
+
+.membership-item ul li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.membership-item button {
+  background-color: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.membership-item button:hover {
+  background-color: #ff3b2e;
+}
+
+/* FAQ Section */
+.faq h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #ff6f61;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.faq-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.faq-item h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ff6f61;
+}
+
+.faq-item p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Quote Section */
+.quote {
+  background-color: #f0f0f0;
+  font-style: italic;
+}
+
+.quote blockquote {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.quote .author {
+  font-size: 18px;
+  color: #ff6f61;
+  font-weight: bold;
+}
+
+/* Contact Section */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+.contact input, 
+.contact textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.contact button {
+  background-color: #ff6f61;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background-color: #ff3b2e;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #fff;
+  margin-top: 50px;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+  font-size: 16px;
+  color: #333;
+}
